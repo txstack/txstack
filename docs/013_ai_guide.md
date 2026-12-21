@@ -6,12 +6,12 @@
 **이 가이드는 설치된 txstack 과 같은 버전이다.** `@txstack/ui` 를 설치하면 함께 온다.
 
 | 무엇                         | 설치된 자리 (`node_modules/@txstack/ui/ai/`) | 사이트 (`https://txstack.github.io/txstack` 뒤) |
-| ---------------------------- | -------------------------------------------- | ------------------------------------------------ |
-| 이 규칙                      | `ai/rules.md`                                | `/ai/rules.md`                                   |
-| 목차 (컴포넌트마다 한 줄)    | `ai/llms.txt`                                | `/llms.txt`                                      |
-| 전체 본문 (규칙 + 문서 전부) | `ai/llms-full.txt`                           | `/llms-full.txt`                                 |
-| 컴포넌트 문서 한 장          | `ai/docs/001_ui/NNN_TxName.md`               | `/ai/docs/001_ui/…`                              |
-| 패키지 README                | `ai/packages/<이름>/README.md`               | `/ai/packages/…`                                 |
+| ---------------------------- | -------------------------------------------- | ----------------------------------------------- |
+| 이 규칙                      | `ai/rules.md`                                | `/ai/rules.md`                                  |
+| 목차 (컴포넌트마다 한 줄)    | `ai/llms.txt`                                | `/llms.txt`                                     |
+| 전체 본문 (규칙 + 문서 전부) | `ai/llms-full.txt`                           | `/llms-full.txt`                                |
+| 컴포넌트 문서 한 장          | `ai/docs/001_ui/NNN_TxName.md`               | `/ai/docs/001_ui/…`                             |
+| 패키지 README                | `ai/packages/<이름>/README.md`               | `/ai/packages/…`                                |
 
 **컴포넌트를 쓰기 전에 그 컴포넌트 문서 한 장을 읽는다.** props 의 정확한 타입은 `dist/*.d.ts` 가 갖는다.
 
