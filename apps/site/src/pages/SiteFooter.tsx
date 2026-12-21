@@ -45,7 +45,7 @@ export function SiteFooter() {
 
         <nav aria-label="Links" className="flex flex-col gap-2">
           <h2 className="text-xs font-semibold tracking-wider text-slate-500 uppercase dark:text-slate-400">Links</h2>
-          <a href="https://github.com/code7004/txstack" className="text-sm hover:underline" target="_blank" rel="noreferrer">
+          <a href="https://github.com/txstack/txstack" className="text-sm hover:underline" target="_blank" rel="noreferrer">
             GitHub
           </a>
           <a href={STORYBOOK_URL} className="text-sm hover:underline" target={STORYBOOK_TARGET}>

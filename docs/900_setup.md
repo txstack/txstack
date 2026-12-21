@@ -23,7 +23,7 @@ corepack enable    # packageManager 필드를 보고 pnpm 10 을 알아서 받�
 ## 2. 저장소
 
 ```sh
-git clone https://github.com/code7004/txstack.git
+git clone https://github.com/txstack/txstack.git
 cd txstack
 pnpm install
 ```

@@ -5,7 +5,7 @@
  * 원본 개인 문서의 경로나 비공개 내용(전화번호 · 주소 · 회사명 · 직함)은 넣지 않는다.
  */
 
-const REPO = "https://github.com/code7004/txstack";
+const REPO = "https://github.com/txstack/txstack";
 
 export interface ProfileLink {
   label: string;
@@ -76,7 +76,7 @@ export const PROJECTS: Project[] = [
     ],
     role: "기획 · 설계 · 구현",
     tech: ["React", "PixiJS", "TypeScript", "NestJS", "pnpm 모노레포"],
-    links: [{ label: "Preview", href: "https://code7004.github.io/TxCasinoPreview/" }]
+    links: [{ label: "Preview", href: "https://txstack.github.io/txcasino-portfolio/" }]
   },
   {
     name: "txstack",

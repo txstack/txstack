@@ -23,7 +23,7 @@ import { dirname, join, posix, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const GITHUB = "https://github.com/code7004/txstack";
+const GITHUB = "https://github.com/txstack/txstack";
 
 /** 실을 패키지 문서 폴더와 그 패키지. 차례가 곧 `llms.txt` · `llms-full.txt` 의 차례다 */
 const SECTIONS = [

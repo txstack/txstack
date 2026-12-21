@@ -38,7 +38,7 @@
 
 - 아바타: 사진 없이 TxAvatar 이니셜
 - 이메일(`code7004@gmail.com`): 이름·역할 바로 아래에 둔다. Contact의 협업 문의 카드도 같은 값을 쓴다
-- 첫 영역 링크: GitHub(`github.com/code7004/txstack`), 대표 프로젝트(§3)로 이동
+- 첫 영역 링크: GitHub(`github.com/txstack/txstack`), 대표 프로젝트(§3)로 이동
 
 근거: 이력서 "핵심 요약"·"자기소개", 면접 요약 "반복해서 써야 할 핵심 문장", `docs/README.md`
 

@@ -13,7 +13,7 @@ const meta = {
         component: [
           "**등록 화면 한 장.** 배치 · 잘못 넣은 값 · 저장 흐름을 한자리에서 본다.",
           "",
-          "폼의 소스는 [`recipes/MemberForm.tsx`](https://github.com/code7004/txstack/blob/main/apps/storybook/src/recipes/MemberForm.tsx) 에 있고,",
+          "폼의 소스는 [`recipes/MemberForm.tsx`](https://github.com/txstack/txstack/blob/main/apps/storybook/src/recipes/MemberForm.tsx) 에 있고,",
           "**슬라이드 편집 레시피가 같은 폼을 그대로 재사용한다** — 등록과 수정을 두 번 짜지 않는다.",
           "",
           "### 어디까지가 라이브러리인가",

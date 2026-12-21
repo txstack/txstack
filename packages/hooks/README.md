@@ -115,7 +115,7 @@ query.status; // number | undefined
 [`@txstack/ui`](https://www.npmjs.com/package/@txstack/ui) · [`@txstack/route-meta`](https://www.npmjs.com/package/@txstack/route-meta) ·
 [`@txstack/axios`](https://www.npmjs.com/package/@txstack/axios) · [`@txstack/fns`](https://www.npmjs.com/package/@txstack/fns)
 
-문서와 예제: <https://code7004.github.io/txstack/>
+문서와 예제: <https://txstack.github.io/txstack/>
 
 ## License
 

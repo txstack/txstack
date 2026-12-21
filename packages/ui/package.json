@@ -13,11 +13,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/code7004/txstack.git",
+    "url": "git+https://github.com/txstack/txstack.git",
     "directory": "packages/ui"
   },
-  "homepage": "https://code7004.github.io/txstack/api/ui",
-  "bugs": "https://github.com/code7004/txstack/issues",
+  "homepage": "https://txstack.github.io/txstack/api/ui",
+  "bugs": "https://github.com/txstack/txstack/issues",
   "type": "module",
   "sideEffects": [
     "**/*.css"

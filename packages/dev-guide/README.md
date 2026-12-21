@@ -129,7 +129,7 @@ UI 컴포넌트를 고르는 규칙(원시 `<button>` 경고 등)은 포함하�
 패키지를 업데이트하면 AI 도구가 참조하는 개발 규칙도 함께 바뀝니다. 규칙이 바뀌는 업데이트는
 프로젝트에 미치는 영향을 검토한 뒤 적용하세요.
 
-1. 업데이트할 버전의 [CHANGELOG](https://github.com/code7004/txstack/blob/main/packages/dev-guide/CHANGELOG.md) 를 저장소에서 먼저 확인합니다 —
+1. 업데이트할 버전의 [CHANGELOG](https://github.com/txstack/txstack/blob/main/packages/dev-guide/CHANGELOG.md) 를 저장소에서 먼저 확인합니다 —
    설치된 `CHANGELOG.md` 에는 아직 새 버전의 기록이 없습니다
 2. 기존 예외(`docs/rules/00_DEV_GUIDE_DIFF.md`)에 영향을 주거나 프로젝트의 규칙과 충돌하는 변경이 있는지 확인합니다
 3. 스크립트 · 문서 구조 · 진행 중인 작업 · AI 지침에 미치는 영향을 확인합니다

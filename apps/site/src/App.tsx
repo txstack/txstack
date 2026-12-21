@@ -203,7 +203,7 @@ function Layout({ children }: { children: ReactNode }) {
                 Storybook
               </a>
             )}
-            <a href="https://github.com/code7004/txstack" className="rounded px-3 py-2 text-sm hover:underline" target="_blank" rel="noreferrer">
+            <a href="https://github.com/txstack/txstack" className="rounded px-3 py-2 text-sm hover:underline" target="_blank" rel="noreferrer">
               GitHub
             </a>
             {/* 아이콘 하나로 줄여 헤더가 붐비지 않게 한다. 이름은 스크린리더가 읽는다 */}

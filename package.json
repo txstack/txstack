@@ -7,10 +7,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/code7004/txstack.git"
+    "url": "git+https://github.com/txstack/txstack.git"
   },
-  "homepage": "https://github.com/code7004/txstack#readme",
-  "bugs": "https://github.com/code7004/txstack/issues",
+  "homepage": "https://github.com/txstack/txstack#readme",
+  "bugs": "https://github.com/txstack/txstack/issues",
   "packageManager": "pnpm@10.0.0",
   "engines": {
     "node": "24.14.0",

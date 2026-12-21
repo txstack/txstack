@@ -15,7 +15,7 @@ const meta = {
           "**목록 화면 한 장.** 솔루션 화면의 태반이 이 모양이다 —",
           "조건을 걸어 찾고, 표로 보고, 쪽을 넘기고, 한 줄을 골라 들어간다.",
           "",
-          "소스는 [`recipes/MemberList.tsx`](https://github.com/code7004/txstack/blob/main/apps/storybook/src/recipes/MemberList.tsx) 하나이고,",
+          "소스는 [`recipes/MemberList.tsx`](https://github.com/txstack/txstack/blob/main/apps/storybook/src/recipes/MemberList.tsx) 하나이고,",
           "**슬라이드 편집 레시피가 같은 목록을 그대로 재사용한다.**",
           "",
           "### 섞이는 컴포넌트",

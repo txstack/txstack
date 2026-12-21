@@ -9,7 +9,7 @@
  * 출처는 라우트 트리다(`src/routes.tsx` 의 `label` · `description`). 메뉴 · 검색과 같은 곳에서 읽어
  * 손으로 따로 적는 목록이 없다.
  *
- * `vite build` 다음에 돈다. `SITE_ORIGIN`(예: `https://code7004.github.io`)을 주면 절대 주소가 필요한
+ * `vite build` 다음에 돈다. `SITE_ORIGIN`(예: `https://txstack.github.io`)을 주면 절대 주소가 필요한
  * `og:url` · `canonical` 도 넣는다.
  */
 import { mkdir, readFile, writeFile } from "node:fs/promises";

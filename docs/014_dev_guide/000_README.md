@@ -32,7 +32,7 @@ dev-guide 를 바꿀 때 골격이 깨지는지를 같은 저장소에서 보려
 
 - `packages/` 가 아니다 — 배포하는 라이브러리가 아니라 한 번 복사하는 것이고, 자기 `pnpm-workspace.yaml` · 설정 파일 · lockfile 을 갖는다.
   txstack 의 워크스페이스 · eslint · prettier 에서 뺐다
-- 복사는 `pnpm dlx degit code7004/txstack/templates/starter <이름>`. CLI(`pnpm create …`)는 쓰는 횟수가 쌓이면 다시 본다 — 그때 이 폴더를 그대로 쓴다
+- 복사는 `pnpm dlx degit txstack/txstack/templates/starter <이름>`. CLI(`pnpm create …`)는 쓰는 횟수가 쌓이면 다시 본다 — 그때 이 폴더를 그대로 쓴다
 - 공개 저장소 규칙이 그대로 적용된다 — 골격에 특정 프로젝트의 내용을 넣지 않는다
 
 `monorepo` 의 `docs/template/` 10장(2026-05-28)은 버리지 않고 1단계 본문의 재료로 쓴다 — 아래 "어디서 가져오나".

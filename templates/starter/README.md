@@ -1,6 +1,6 @@
 # starter
 
-[`@txstack/dev-guide`](https://code7004.github.io/txstack/docs/dev-guide) 를 따르는 새 프로젝트 골격입니다.
+[`@txstack/dev-guide`](https://txstack.github.io/txstack/docs/dev-guide) 를 따르는 새 프로젝트 골격입니다.
 txstack 저장소의 `templates/starter` 에 있고, dev-guide · `@txstack/ui` 를 배포하기 전에 이 골격이 그대로 통과하는지 검증합니다.
 복사하면 바로 `pnpm dev` 로 화면과 API 가 뜨고, `pnpm check` 가 통과하는 상태에서 시작합니다.
 
@@ -19,7 +19,7 @@ txstack 저장소의 `templates/starter` 에 있고, dev-guide · `@txstack/ui` 
 이력 없이 한 번 복사합니다. 복사한 뒤에는 txstack 과 이어지지 않습니다 — 규칙은 dev-guide 버전을 올려 받습니다.
 
 ```sh
-pnpm dlx degit code7004/txstack/templates/starter my-service
+pnpm dlx degit txstack/txstack/templates/starter my-service
 cd my-service
 git init
 pnpm install

@@ -5,7 +5,7 @@
 
 **이 가이드는 설치된 txstack 과 같은 버전이다.** `@txstack/ui` 를 설치하면 함께 온다.
 
-| 무엇                         | 설치된 자리 (`node_modules/@txstack/ui/ai/`) | 사이트 (`https://code7004.github.io/txstack` 뒤) |
+| 무엇                         | 설치된 자리 (`node_modules/@txstack/ui/ai/`) | 사이트 (`https://txstack.github.io/txstack` 뒤) |
 | ---------------------------- | -------------------------------------------- | ------------------------------------------------ |
 | 이 규칙                      | `ai/rules.md`                                | `/ai/rules.md`                                   |
 | 목차 (컴포넌트마다 한 줄)    | `ai/llms.txt`                                | `/llms.txt`                                      |

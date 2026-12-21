@@ -10,7 +10,7 @@ import { STORYBOOK_URL } from "../lib/links";
  * 측정하거나 확인받은 것이 없어 싣지 않는다. 소비자 프로젝트 이름도 싣지 않는다.
  */
 
-const REPO = "https://github.com/code7004/txstack/blob/main/";
+const REPO = "https://github.com/txstack/txstack/blob/main/";
 
 /** 저장소의 파일. 주장마다 확인할 자리를 붙인다 */
 function Src({ path, children }: { path: string; children?: ReactNode }) {

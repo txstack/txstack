@@ -3,7 +3,7 @@ import { CodeBlock } from "../components/CodeBlock";
 import { Block, Page } from "../components/Page";
 import { PROFILE } from "./profile/profile";
 
-const REPO = "https://github.com/code7004/txstack";
+const REPO = "https://github.com/txstack/txstack";
 
 /**
  * 무엇을 들고 어디로 가는가. **라이브러리 이야기는 저장소 하나로 받는다** — 흩어지면 답이 흩어진다.

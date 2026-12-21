@@ -56,7 +56,7 @@
 이전 구현 전체(4개 패키지 소스 · Storybook · playground)와 git 커밋 53개는
 **저장소 밖 번들**(`txstack-legacy.bundle`)에 보존되어 있다. 원격의 `legacy` 브랜치는 2026-11-17 에 지웠다.
 **필요한 파일만 `git show legacy:<경로>` 로 꺼내 읽는다** — 받는 법은 [900_setup](900_setup.md) 3장.
-원격 저장소(`github.com/code7004/txstack`)의 히스토리도 이때 리셋했다.
+원격 저장소(`github.com/txstack/txstack`)의 히스토리도 이때 리셋했다.
 
 다시 시작한 이유는 코드가 나빠서가 아니라 **문서가 코드보다 앞서 나갔기 때문**이다.
 직전 문서 체계는 1,800줄이었는데 실제 정리된 컴포넌트는 4개였다.
@@ -244,7 +244,7 @@ iOS · Android 서비스가 열리면 그 카드에 링크를 더한다.
    뼈대(A) · 내용(B) · 진짜 데이터(C)까지 섰다. 계획과 진행은 [005_site](005_site.md) 가 갖는다.
    - [x] `Profile` — 소개 · 역량 · 대표 프로젝트 · txstack으로 이어진 과정 · 경력 · 기술 (2026-10-15, [011](011_profile_content.md))
    - [x] `Contact` — 라이브러리 문의는 GitHub 이슈, 협업 제안은 메일 카드로 나눴다. Profile 머리에도 메일을 둔다 (2026-10-16)
-   - [x] GitHub Pages — `https://code7004.github.io/txstack/`, Storybook 은 그 아래 `/storybook/`.
+   - [x] GitHub Pages — `https://txstack.github.io/txstack/`, Storybook 은 그 아래 `/storybook/`.
          `main` 에 푸시하면 [`.github/workflows/pages.yml`](../.github/workflows/pages.yml) 이 다시 올린다.
          **npm 배포보다 먼저 올렸다** — 소비자 프로젝트에 적용하며 볼 문서 자리가 필요했다
 

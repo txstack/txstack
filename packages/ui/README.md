@@ -45,7 +45,7 @@ import { TxButton, TxFlex, TxLoading } from "@txstack/ui";
 | Layout         | `TxFlex` · `TxGrid` · `TxCard` · `TxDivider` · `TxTabs` · `TxCollapsible` · `TxAccordion` · `TxScrollArea` · `TxCarousel` · `TxAvatar` |
 | App shell      | `TxAppShell` · `TxNavBar` · `TxSideNav` · `TxTabBar` · `TxBreadcrumb`                                                                  |
 
-컴포넌트마다 무엇을 할 수 있는지는 [Storybook](https://code7004.github.io/txstack/storybook/) 에서 직접 눌러 보며 확인할 수 있습니다.
+컴포넌트마다 무엇을 할 수 있는지는 [Storybook](https://txstack.github.io/txstack/storybook/) 에서 직접 눌러 보며 확인할 수 있습니다.
 
 ### Subpaths — table and date picker
 
@@ -145,7 +145,7 @@ Claude Code · Cursor 같은 도구의 프로젝트 지침(`CLAUDE.md` 등)에�
 [`@txstack/hooks`](https://www.npmjs.com/package/@txstack/hooks) · [`@txstack/route-meta`](https://www.npmjs.com/package/@txstack/route-meta) ·
 [`@txstack/axios`](https://www.npmjs.com/package/@txstack/axios) · [`@txstack/fns`](https://www.npmjs.com/package/@txstack/fns)
 
-문서와 예제: <https://code7004.github.io/txstack/>
+문서와 예제: <https://txstack.github.io/txstack/>
 
 ## License
 

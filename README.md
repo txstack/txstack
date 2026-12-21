@@ -18,8 +18,8 @@ React 관리 화면을 빠르게 만들기 위해, 실제 서비스 세 곳에 �
 pnpm add @txstack/ui   # 필요한 패키지만 골라 설치한다
 ```
 
-- **가이드 · 예제 · API** — <https://code7004.github.io/txstack/>
-- **컴포넌트 카탈로그(Storybook)** — <https://code7004.github.io/txstack/storybook/>
+- **가이드 · 예제 · API** — <https://txstack.github.io/txstack/>
+- **컴포넌트 카탈로그(Storybook)** — <https://txstack.github.io/txstack/storybook/>
 - **개발 문서** — [`docs/README.md`](docs/README.md). 무엇을 만드는지, 어디까지 왔는지, 다음에 뭘 할 차례인지가 거기 있다.
 
 ## Development
