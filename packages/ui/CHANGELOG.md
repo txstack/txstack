@@ -1,5 +1,11 @@
 # @txstack/ui
 
+## 0.1.7
+
+### Patch Changes
+
+- `TxForm.Flex` 안에서 필드 옆에 둔 버튼이 컨트롤의 아래 끝에 맞는다. 오류가 뜬 줄에서도 컨트롤끼리 맞는다. `TxForm` 밖에 둔 `TxForm.Flex` 는 이제 빈 메시지 자리를 잡지 않는다 — 오류가 뜰 때 아래가 밀리지 않아야 하면 그 줄에 `--tx-form-message-reserve` 를 준다. `TxForm` 안의 줄은 그대로 잡는다.
+
 ## 0.1.6
 
 ### Patch Changes

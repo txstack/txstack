@@ -233,6 +233,9 @@ export function GuideForms() {
             <code>TxForm</code>에 주면 폼 안의 모든 칸이, <code>TxForm.Flex</code>에 주면 그 줄의 칸만 따릅니다. 안쪽 줄에 <code>captionPlacement=&quot;top&quot;</code>을 주면 그 줄만 위에 쌓습니다 — 가까운 쪽이 이깁니다.
           </li>
           <li>
+            조회 버튼을 같은 줄에 두면 입력란의 아래 끝에 맞춰집니다. 버튼이 폭을 나눠 갖지 않게 하려면 <code>className=&quot;flex-none&quot;</code>을 주세요.
+          </li>
+          <li>
             오류 문구는 입력란 아래 제자리에 뜹니다. 미리 자리를 잡고 싶으면 <code>--tx-form-message-reserve</code>를 덮으세요.
           </li>
           <li>

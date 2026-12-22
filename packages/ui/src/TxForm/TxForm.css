@@ -225,3 +225,45 @@
 .tx-form-flex > .tx-form-label {
   flex: 0 0 auto;
 }
+
+/**
+ * **필드와 버튼을 한 줄에 놓으면 컨트롤끼리 아래 끝이 맞는다.** 툴바의 `권역 [▾] [다시 집계]` 자리다.
+ *
+ * 필드는 컨트롤 아래에 메시지 자리를 갖고 버튼은 갖지 않는다. 그 차이를 `--tx-form-flex-message-space`
+ * 하나로 센다 — 빈 메시지는 그만큼 높이를 갖고, 필드가 아닌 자식은 그만큼 아래를 띄운다.
+ * 캡션 높이는 재지 않는다. 아래에서 맞추므로 캡션이 몇 줄이든, 어디에 놓이든 상관없다.
+ *
+ * | 줄이 있는 곳                         | 메시지 자리                                       |
+ * | ------------------------------------ | ------------------------------------------------- |
+ * | 폼 밖 (툴바)                         | 잡지 않는다. `--tx-form-message-reserve` 로 잡는다 |
+ * | `TxForm` 안                          | 폼의 다른 필드처럼 한 줄 잡는다                   |
+ * | `TxForm` 안 + 캡션을 테두리에 얹음   | 잡지 않는다                                       |
+ * | 어디든, 줄 안에 메시지가 떠 있을 때  | 한 줄 잡는다 — 옆 컨트롤이 같이 내려가지 않는다   |
+ *
+ * `--tx-form-message-reserve: 0` 처럼 단위 없는 0 을 주면 `calc()` 이 무효가 되어 높이도 여백도 0 이다.
+ * 필드와 버튼이 같은 값을 읽으므로 그때도 맞는다.
+ */
+.tx-form-flex:has(.tx-form-field) {
+  --tx-form-flex-message-space: var(--tx-form-message-reserve, 0px);
+
+  align-items: flex-end;
+}
+
+.tx-form .tx-form-flex:has(.tx-form-field:not([data-caption-placement="border"])) {
+  --tx-form-flex-message-space: calc(var(--tx-form-message-gap, 0.25rem) + var(--tx-form-message-reserve, calc(var(--tx-form-message-font-size, 0.75rem) * var(--tx-form-message-line-height, 1.5))));
+}
+
+/* 뜬 메시지는 실제로 한 줄을 차지한다. 그래서 `--tx-form-message-reserve` 를 보지 않는다 */
+.tx-form-flex.tx-form-flex:has(.tx-form-field .tx-form-field__message:not(:empty)) {
+  --tx-form-flex-message-space: calc(var(--tx-form-message-gap, 0.25rem) + var(--tx-form-message-font-size, 0.75rem) * var(--tx-form-message-line-height, 1.5));
+}
+
+.tx-form-flex .tx-form-field > .tx-form-field__message:empty {
+  min-height: var(--tx-form-flex-message-space);
+  margin-top: 0;
+}
+
+/* 필드를 감싼 자식(TxCapsLockCheck 등)은 안의 필드가 이미 자리를 갖는다 */
+.tx-form-flex:has(.tx-form-field) > :not(.tx-form-field):not(:has(.tx-form-field)) {
+  margin-bottom: var(--tx-form-flex-message-space);
+}

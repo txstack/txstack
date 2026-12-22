@@ -31,25 +31,26 @@
 
 ### Button · Choice · Input
 
-| 만들려는 것                                   | 쓸 컴포넌트                           | 짚을 것                                                                                             |
-| --------------------------------------------- | ------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 버튼 · 제출 버튼 · 위험한 동작 버튼           | `TxButton`                            | `type` 기본값이 `"button"` 이다. 제출은 `type="submit"`. `onClick` 이 Promise 면 끝날 때까지 잠긴다 |
-| 선 하나짜리 알약 버튼 (흰 바탕 + 테두리)      | `TxButton` + 토큰                     | `--tx-button-border-width` · `--tx-button-border-color`. `className` 으로 `border` 를 덮지 않는다   |
-| 아이콘만 있는 버튼 (닫기 ✕ · 검색 ⌕ · 더보기) | `TxButton icon`                       | 정사각형이 된다. **`aria-label` 을 함께 준다**                                                      |
-| 눌러서 글자 복사                              | `TxCopyButton`                        |                                                                                                     |
-| ⋯ 더보기 메뉴 · 눌러서 펼치는 동작 목록       | `TxDropMenu`                          | 오른쪽에 붙은 트리거(헤더의 계정 버튼)는 `align="end"` — 메뉴 오른쪽 끝을 트리거에 맞춘다           |
-| 우클릭 메뉴                                   | `TxContextMenu`                       |                                                                                                     |
-| 한 줄 입력 · 검색창                           | `TxInput` · `TxSearchInput`           |                                                                                                     |
-| 여러 줄 입력                                  | `TxTextarea`                          |                                                                                                     |
-| 숫자 입력 (올리고 내리기)                     | `TxNumberInput`                       | `type="number"` 를 쓰지 않는다                                                                      |
-| 체크박스 · 라디오 · 켜고 끄는 스위치          | `TxCheckBox` · `TxRadio` · `TxSwitch` | 스위치는 "바로 적용", 체크박스는 "제출할 때 적용"                                                   |
-| 값을 끌어서 고르기 (범위 포함)                | `TxSlider`                            |                                                                                                     |
-| 하나 고르는 select · 여러 개 고르기           | `TxDropdown` · `TxDropdownMulti`      |                                                                                                     |
-| 쳐 넣으면서 후보 고르기 (자동완성)            | `TxCombobox`                          |                                                                                                     |
-| 날짜 고르기                                   | `TxDayPicker`                         | 진입점 `@txstack/ui/daypicker` + `react-day-picker`                                                 |
-| 파일 고르기 · 끌어다 놓기                     | `TxFileUpload`                        | 어디로 보낼지는 앱이 정한다                                                                         |
-| 비밀번호 칸의 Caps Lock 경고                  | `TxCapsLockCheck`                     |                                                                                                     |
-| 폼의 캡션 · 필수 표시 · 오류 문구 · 2단 배치  | `TxForm` · `TxFormField`              | 캡션 · 오류를 입력란과 `<label>` · `aria-*` 로 잇는다                                               |
+| 만들려는 것                                   | 쓸 컴포넌트                           | 짚을 것                                                                                                                      |
+| --------------------------------------------- | ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| 버튼 · 제출 버튼 · 위험한 동작 버튼           | `TxButton`                            | `type` 기본값이 `"button"` 이다. 제출은 `type="submit"`. `onClick` 이 Promise 면 끝날 때까지 잠긴다                          |
+| 선 하나짜리 알약 버튼 (흰 바탕 + 테두리)      | `TxButton` + 토큰                     | `--tx-button-border-width` · `--tx-button-border-color`. `className` 으로 `border` 를 덮지 않는다                            |
+| 아이콘만 있는 버튼 (닫기 ✕ · 검색 ⌕ · 더보기) | `TxButton icon`                       | 정사각형이 된다. **`aria-label` 을 함께 준다**                                                                               |
+| 눌러서 글자 복사                              | `TxCopyButton`                        |                                                                                                                              |
+| ⋯ 더보기 메뉴 · 눌러서 펼치는 동작 목록       | `TxDropMenu`                          | 오른쪽에 붙은 트리거(헤더의 계정 버튼)는 `align="end"` — 메뉴 오른쪽 끝을 트리거에 맞춘다                                    |
+| 우클릭 메뉴                                   | `TxContextMenu`                       |                                                                                                                              |
+| 한 줄 입력 · 검색창                           | `TxInput` · `TxSearchInput`           |                                                                                                                              |
+| 여러 줄 입력                                  | `TxTextarea`                          |                                                                                                                              |
+| 숫자 입력 (올리고 내리기)                     | `TxNumberInput`                       | `type="number"` 를 쓰지 않는다                                                                                               |
+| 체크박스 · 라디오 · 켜고 끄는 스위치          | `TxCheckBox` · `TxRadio` · `TxSwitch` | 스위치는 "바로 적용", 체크박스는 "제출할 때 적용"                                                                            |
+| 값을 끌어서 고르기 (범위 포함)                | `TxSlider`                            |                                                                                                                              |
+| 하나 고르는 select · 여러 개 고르기           | `TxDropdown` · `TxDropdownMulti`      |                                                                                                                              |
+| 쳐 넣으면서 후보 고르기 (자동완성)            | `TxCombobox`                          |                                                                                                                              |
+| 날짜 고르기                                   | `TxDayPicker`                         | 진입점 `@txstack/ui/daypicker` + `react-day-picker`                                                                          |
+| 파일 고르기 · 끌어다 놓기                     | `TxFileUpload`                        | 어디로 보낼지는 앱이 정한다                                                                                                  |
+| 비밀번호 칸의 Caps Lock 경고                  | `TxCapsLockCheck`                     |                                                                                                                              |
+| 폼의 캡션 · 필수 표시 · 오류 문구 · 2단 배치  | `TxForm` · `TxFormField`              | 캡션 · 오류를 입력란과 `<label>` · `aria-*` 로 잇는다                                                                        |
+| 필드 옆에 버튼을 두는 툴바 (필터 + 조회 버튼) | `TxForm.Flex`                         | `<div>` · `TxFlex` 로 놓으면 필드의 빈 메시지 자리만큼 버튼이 내려간다. 캡션을 테두리에 얹으려면 `captionPlacement="border"` |
 
 ### Container · Layout
 
