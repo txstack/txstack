@@ -18,6 +18,18 @@ import type { TxFormFlexProps } from "./TxForm.types";
  *
  * 폭을 나누고 싶지 않은 자식은 `className` 으로 되돌린다 — `<TxButton className="flex-none" />`.
  *
+ * **필드 옆에 버튼을 두는 줄은 이걸로 감싼다.** 버튼 아래 끝이 컨트롤 아래 끝에 맞는다.
+ * `<div style={{ display: "flex" }}>` 나 `TxFlex` 로 놓으면 필드가 비워 둔 메시지 자리만큼 버튼이 내려간다.
+ *
+ * ```tsx
+ * <TxForm.Flex>
+ *   <TxForm.Dropdown caption="권역" data={REGIONS} value={region} onChangeText={setRegion} />
+ *   <TxButton className="flex-none" variant="secondary" label="다시 집계" />
+ * </TxForm.Flex>
+ * ```
+ *
+ * `<form>` 밖의 줄은 메시지 자리를 미리 잡지 않는다. `TxForm` 안의 줄은 다른 필드처럼 잡는다.
+ *
  * `captionPlacement="border"` 를 주면 **이 줄의 필드 캡션이 테두리에 얹힌다** — 툴바용이다.
  */
 export const TxFormFlex = ({ captionPlacement, className, children, ...props }: TxFormFlexProps) => (

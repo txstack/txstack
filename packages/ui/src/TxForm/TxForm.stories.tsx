@@ -77,6 +77,7 @@ const meta = {
           "- `error` 를 주면 컨트롤이 **잘못된 값**으로 표시되고 메시지가 그 컨트롤의 설명으로 이어진다",
           "- `warning` 과 `error` 는 **자리가 하나다.** 둘 다 주면 `error` 가 보인다",
           "- 메시지 자리는 비어 있어도 잡아 둔다. 에러가 떴다 사라져도 아래 줄이 밀리지 않는다",
+          "- **필드 옆에 버튼을 두는 줄은 `TxForm.Flex` 로 감싼다.** 버튼이 컨트롤에 맞춰진다",
           "- `onSubmit` 은 `preventDefault` 가 이미 걸려 있다",
           "- **감싼 컴포넌트의 props 를 전부 그대로 받는다.** `className` 만 필드 상자가 가져간다",
           "",
@@ -226,7 +227,7 @@ export const Toolbar: Story = {
   parameters: noControls,
   render: () => (
     <div className="flex max-w-3xl flex-col gap-6">
-      <TxForm.Flex captionPlacement="border" className="items-start">
+      <TxForm.Flex captionPlacement="border">
         <TxForm.SearchInput caption="검색어" placeholder="아이디 · 닉네임" className="flex-[3]" />
         <TxForm.Dropdown caption="금액필터" data={["총입금", "총출금", "총환불"]} value="총입금" />
         <TxForm.Input caption="총입금 이상" type="number" placeholder="0" />
@@ -242,6 +243,40 @@ export const Toolbar: Story = {
       </TxForm>
     </div>
   )
+};
+
+/**
+ * **필드 옆에 버튼을 두는 줄.** `TxForm.Flex` 로 감싸면 버튼 아래 끝이 컨트롤 아래 끝에 맞는다.
+ * 캡션이 위에 있든 테두리에 얹히든 같다.
+ *
+ * 버튼이 폭을 나눠 갖지 않게 하려면 `className="flex-none"` 을 준다.
+ *
+ * `<form>` 밖의 줄은 메시지 자리를 미리 잡지 않는다. 그래서 메시지가 뜨면 줄 아래가 한 줄 밀린다 —
+ * 버튼으로 켜고 꺼 보라. 그때도 줄 안의 컨트롤끼리는 맞는다.
+ */
+export const FieldWithButton: Story = {
+  parameters: noControls,
+  render: function FieldWithButtonStory() {
+    const [invalid, setInvalid] = useState(false);
+    const error = invalid ? "권역을 고르세요" : undefined;
+
+    return (
+      <div className="flex max-w-md flex-col gap-6">
+        <TxForm.Flex>
+          <TxForm.Dropdown caption="권역" data={CITIES} placeholder="고르세요" error={error} />
+          <TxButton className="flex-none" variant="secondary" label="다시 집계" />
+        </TxForm.Flex>
+
+        <TxForm.Flex captionPlacement="border">
+          <TxForm.Dropdown caption="권역" data={CITIES} placeholder="고르세요" error={error} />
+          <TxForm.Input caption="키워드" placeholder="검색어" />
+          <TxButton className="flex-none" variant="secondary" label="다시 집계" />
+        </TxForm.Flex>
+
+        <TxButton label={invalid ? "에러 지우기" : "에러 띄우기"} variant="secondary" onClick={() => setInvalid((prev) => !prev)} />
+      </div>
+    );
+  }
 };
 
 /**

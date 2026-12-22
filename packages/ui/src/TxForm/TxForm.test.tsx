@@ -501,9 +501,25 @@ describe("TxForm — CSS 계약", () => {
     expect(css).toContain(".tx-form[data-label-width] .tx-form-field:not([data-caption-placement]) {");
     // 표시는 필드 자신에게서 시작한다 — 조상의 속성으로 안쪽 필드를 짚으면 가까운 쪽이 이기지 못한다
     const selectors = [...css.matchAll(/([^{}]+)\{/g)].flatMap((m) => m[1].split(",").map((part) => part.trim()));
-    const keyed = selectors.filter((selector) => selector.includes('data-caption-placement="'));
+    // `:has()` 안은 뺀다. 줄이 자기 안의 필드를 살피는 것이라 필드를 짚는 게 아니다
+    const keyed = selectors.map((selector) => selector.replace(/:has\((?:[^()]|\([^()]*\))*\)/g, "")).filter((selector) => selector.includes('data-caption-placement="'));
     expect(keyed.length).toBeGreaterThan(0);
     expect(keyed.filter((selector) => !selector.startsWith(".tx-form-field[data-caption-placement="))).toEqual([]);
+  });
+
+  /**
+   * 필드 + 버튼 줄. jsdom 은 배치를 못 재므로 **같은 값을 두 자리가 읽는지**를 본다 —
+   * 빈 메시지의 높이와 필드가 아닌 자식의 아래 여백이 갈라지면 버튼이 컨트롤에서 어긋난다.
+   */
+  it("TxForm.Flex — 빈 메시지와 버튼이 같은 메시지 자리를 읽는다", () => {
+    expect(css).toMatch(/\.tx-form-flex:has\(\.tx-form-field\)\s*\{[^}]*align-items: flex-end/);
+    expect(css).toMatch(/\.tx-form-flex \.tx-form-field > \.tx-form-field__message:empty\s*\{\s*min-height: var\(--tx-form-flex-message-space\);\s*margin-top: 0;/);
+    expect(css).toMatch(/> :not\(\.tx-form-field\):not\(:has\(\.tx-form-field\)\)\s*\{\s*margin-bottom: var\(--tx-form-flex-message-space\);/);
+  });
+
+  it("TxForm.Flex — 폼 밖에서는 메시지 자리를 안 잡고, 폼 안에서는 잡는다", () => {
+    expect(css).toMatch(/\n\.tx-form-flex:has\(\.tx-form-field\)\s*\{\s*--tx-form-flex-message-space: var\(--tx-form-message-reserve, 0px\);/);
+    expect(css).toMatch(/\.tx-form \.tx-form-flex:has\([^{]*\{\s*--tx-form-flex-message-space: calc\(/);
   });
 
   it("styles.css 에 실려 나간다 — 안 실리면 소비자에게 도달하지 않는다", () => {

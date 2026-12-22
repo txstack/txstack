@@ -7,7 +7,7 @@
 | 진입점      | `@txstack/ui`                                             |
 | 내보내는 것 | `TxForm, TxFormField`                                     |
 | 소스        | [`packages/ui/src/TxForm/`](../../packages/ui/src/TxForm) |
-| 테스트      | 39개                                                      |
+| 테스트      | 41개                                                      |
 
 ## 개발 목적
 
@@ -18,10 +18,24 @@
 코어 배럴이 `react-day-picker` 를 import 하면 optional peer 가 성립하지 않는다.
 날짜 필드는 `@txstack/ui/daypicker` 의 `TxFormDayPicker` · `TxFormDayPickerRange` 다.
 
+**필드 옆에 버튼을 두는 줄은 `TxForm.Flex` 로 감싼다.** 버튼 아래 끝이 컨트롤 아래 끝에 맞는다.
+
+```tsx
+<TxForm.Flex>
+  <TxForm.Dropdown caption="권역" data={REGIONS} value={region} onChangeText={setRegion} />
+  <TxButton className="flex-none" variant="secondary" label="다시 집계" />
+</TxForm.Flex>
+```
+
+- 필드는 메시지가 없어도 컨트롤 아래에 한 줄을 비워 둔다. `<div>` · `TxFlex` 로 놓고 아래를 맞추면
+  버튼이 그만큼(기본 22px) 내려간다
+- 캡션을 테두리에 얹으려면 `captionPlacement="border"` 를 더한다. 정렬은 같다
+- 자식은 폭을 똑같이 나눠 갖는다. 버튼을 내용만큼만 두려면 `className="flex-none"` (또는 `style={{ flex: "none" }}`)
+
 ## 개발 항목
 
 - [x] **구현** — `packages/ui/src/TxForm/`
-- [x] **테스트** — 39개
+- [x] **테스트** — 41개
 - [x] **스토리** — `TxForm.stories.tsx`
 - [x] **CSS 계약 테스트** — 토큰 · 다크 분기 없음 · `styles.css` 적재 · `@layer tx`
 
@@ -156,6 +170,27 @@ Context 로 내려간 값을 읽는 것은 `TxForm.Label` 뿐이었는데, 필�
    바꿨다 — `"top"` 을 준 줄도 `labelWidth` 폼 안에서 위에 쌓인다
 
 체크박스는 `:has(> .tx-checkbox)` 로 걸러 위에 쌓던 그대로 둔다. 캡션 글자는 이 배치에서만 기본 `0.75rem` 이다.
+
+### 필드 옆 버튼은 `TxForm.Flex` 가 맞춘다 (2026-12-22)
+
+소비자 툴바에서 버튼이 드롭다운보다 22px 내려간다는 보고가 왔다. 필드의 빈 메시지 자리(4 + 18px)다.
+그때 있던 방법은 어느 것도 정확히 맞지 않았다. Chromium 에서 잰 **버튼 아래 끝 − 컨트롤 아래 끝**이다.
+
+| 줄                                                       | 전     | 후            |
+| -------------------------------------------------------- | ------ | ------------- |
+| `<div>` + `align-items: flex-end`                        | 22px   | 22px (그대로) |
+| 위 + `--tx-form-message-reserve: 0`                      | 4px    | 4px (그대로)  |
+| `TxForm.Flex`                                            | −1.8px | 0             |
+| `TxForm.Flex captionPlacement="border"`                  | −3px   | 0             |
+| `TxForm.Flex captionPlacement="border"` + 한 필드에 오류 | 8px    | 0             |
+
+- **아래에서 맞춘다.** 캡션 높이만큼 버튼을 내리는 칸(`TxForm.Action`)은 만들지 않았다 — 캡션이 두 줄이 되거나
+  테두리에 얹히면 그 높이가 달라진다. 아래에는 메시지 자리 하나만 있고 그 높이는 토큰에서 나온다
+- **폼 밖의 줄은 메시지 자리를 잡지 않는다.** 툴바에 메시지가 뜰 일이 드물다
+- **`TxForm` 안의 줄은 그대로 잡는다.** 폼 안에서 두 칸을 나란히 놓은 줄까지 0 으로 하면,
+  오류가 뜰 때 아래 줄이 밀리지 않는다는 폼의 약속이 그 줄에서만 깨진다
+- **메시지가 뜬 줄은 모두가 한 줄을 잡는다.** 안 그러면 오류가 없는 옆 컨트롤이 메시지 바닥으로 내려간다.
+  메시지가 두 줄이 되면 그만큼은 어긋난다
 
 ### `TxForm.Flex` 는 폭을 나눈다
 

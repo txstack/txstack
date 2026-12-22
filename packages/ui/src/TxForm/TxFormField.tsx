@@ -16,6 +16,9 @@ import type { TxFormFieldProps } from "./TxForm.types";
  * </TxForm.Field>
  * ```
  *
+ * 메시지가 없어도 **아래에 한 줄을 비워 둔다.** 옆에 버튼을 두려면 `TxForm.Flex` 로 감싼다 —
+ * 그 자리를 빼고 컨트롤끼리 맞춘다.
+ *
  * 명세: `docs/001_ui/014_TxForm.md`
  */
 export const TxFormField = forwardRef<HTMLDivElement, TxFormFieldProps>(function TxFormField({ caption, warning, error, htmlFor, captionId, messageId, className, children, ...props }, ref) {
